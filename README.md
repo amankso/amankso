@@ -24,8 +24,9 @@ Backend Developer focused on building scalable and real-time systems using Java 
 
 ## 📫 Contact
 
-* Email: [devshivaman@gmail.com](mailto:devshivaman@gmail.com)
-* LinkedIn:[ (add your link)](https://www.linkedin.com/in/aman-kumar-singh-7a489a387/)
+* 📧 Email: [devshivaman@gmail.com](mailto:devshivaman@gmail.com)
+* 💼 LinkedIn: [Aman Kumar Singh](https://www.linkedin.com/in/aman-kumar-singh-7a489a387/)
+
 
 ---
 
