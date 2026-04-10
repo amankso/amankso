@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Aman Singh
 
-<!--
-**amankso/amankso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer focused on building scalable and real-time systems using Java and Spring Boot. Strong interest in distributed systems, microservices, and system design. Dsa enthusiast
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently Working On
+
+* Event Ticketing Platform (Microservices architecture with Eureka)
+* Real-time systems using Kafka and WebSockets
+* Strengthening system design and backend fundamentals
+
+---
+
+## 🛠️ Tech Stack
+
+* Java, SQL, C
+* Spring Boot, Spring Security, REST APIs,Microservices
+* Kafka, WebSockets, Redis, Docker
+* MySQL, PostgreSQL
+* Git, Maven, Postman, IntelliJ
+
+---
+
+## 📫 Contact
+
+* Email: [devshivaman@gmail.com](mailto:devshivaman@gmail.com)
+* LinkedIn:[ (add your link)](https://www.linkedin.com/in/aman-kumar-singh-7a489a387/)
+
+---
+
+⭐ Building real-world systems and continuously improving as a backend engineer.
